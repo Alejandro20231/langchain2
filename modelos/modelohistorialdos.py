@@ -6,7 +6,7 @@ from langchain_core.messages import HumanMessage, AIMessage
 
 class ModeloHistorialdos:
     
-    def __init__(self, api_key: str | None = None, model: str = "gemini-2.5-flash", temperature: float = 0.7): # <--- Modelo corregido
+    def __init__(self, api_key: str | None = None, model: str = "gemini-2.5-flash", temperature: float = 0.7): 
         load_dotenv()
         api_key = api_key or os.getenv("GOOGLE_API_KEY") or os.getenv("GEMINI_API_KEY")
         if not api_key:

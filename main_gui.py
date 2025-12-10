@@ -1,6 +1,9 @@
+import os
+os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
+
 from PyQt5 import QtWidgets
 import sys
-import os
+
 
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -13,6 +16,5 @@ def main():
     ventana = Load_ventana_principal()
     ventana.show()
     sys.exit(app.exec_())
-
-if __name__ == "__main__":
+    
     main()

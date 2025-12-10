@@ -29,7 +29,7 @@ class ModeloGemini:
         """Genera texto a partir del prompt usando Gemini"""
         prompt = (prompt or "").strip()
         if not prompt:
-            return "⚠ Escribe un prompt válido."
+            return "Escribe un prompt válido."
 
         # Encadenar prompt y modelo (LCEL pipeline)
         chain = self.prompt | self.llm
